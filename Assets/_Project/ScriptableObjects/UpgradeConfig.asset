@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5144d7a16427b840a4c4b260291e85d, type: 3}
+  m_Name: UpgradeConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ActionAdventure2D.Core.UpgradeConfigSO
+  maxLevel: 5
+  baseHp: 100
+  hpPerLevel: 20
+  hpBaseCost: 60
+  hpCostStep: 50
+  bonusAttackPerLevel: 4
+  attackBaseCost: 70
+  attackCostStep: 60
+  baseSkillCooldown: 4
+  cooldownReducePerLevel: 0.4
+  minSkillCooldown: 1.6
+  skillBaseCost: 80
+  skillCostStep: 60
