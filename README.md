@@ -5,6 +5,14 @@
 
 Fight through a forest and ruined halls to reach the Bringer of Death. Chain sword strikes, dash out of an attack, or launch a sword wave while the boss winds up its next move.
 
+## Gameplay
+
+| Forest | Ruins | Boss Lair |
+| --- | --- | --- |
+| ![Dash tutorial in the forest](Docs/Media/forest.png) | ![Spike pit in the ruins](Docs/Media/ruins.png) | ![Bringer of Death encounter](Docs/Media/boss.png) |
+| **Main menu** | **Stage select** | **Upgrade shop** |
+| ![Shadow Knight main menu](Docs/Media/home.png) | ![Stage selection and progress](Docs/Media/stages.png) | ![Health, attack and cooldown upgrades](Docs/Media/shop.png) |
+
 ## Three stages
 
 | Scene | Challenge |
@@ -26,7 +34,7 @@ flowchart LR
         E --> F[LevelSessionManager]
     end
     subgraph Data
-        G[EnemyStatsSO]
+        G["ScriptableObjects (EnemyStatsSO, UpgradeConfigSO)"]
         H[SaveSystem]
     end
     subgraph Presentation
@@ -55,8 +63,10 @@ flowchart LR
 
 The paused Unity Editor view shows 19 batches at 1920 × 1080. The selected Profiler frame shows 440 B of GC allocation in PlayerLoop. Device performance needs a separate capture during active play.
 
-- Hold movement while tapping attack and swiping to jump. Check that movement continues.
-- During phase two, jump over a shockwave and check that the HUD stays clear of the action.
+**Redmi Note 14 (Android)**
+
+- Holding a movement button while tapping attack or swiping worked without touch conflicts.
+- Saved progress persisted after force-closing and reopening the app.
 
 ## Controls
 
