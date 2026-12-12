@@ -1,7 +1,7 @@
 # Shadow Knight 2D
 
 **Unity 6000.3.30f1 · C# · URP 2D · Android · WebGL**  
-[Game page on itch.io](https://lomanhxum.itch.io/shadow-knight-2d) · [C# source](Assets/_Project/Scripts) · [Controls](#controls)
+[Game page on itch.io](https://lomanhxum.itch.io/shadow-knight-2d) · [Download Android APK v1.0](https://github.com/lomanhxum/Shadow-Knight-2D/releases/download/v1.0.0/ShadowKnight2D.apk) · [C# source](Assets/_Project/Scripts) · [Controls](#controls)
 
 Fight through a forest and ruined halls to reach the Bringer of Death. Chain sword strikes, dash out of an attack, or launch a sword wave while the boss winds up its next move.
 
@@ -60,16 +60,23 @@ The paused Unity Editor view shows 19 batches at 1920 × 1080. The selected Prof
 
 ## Controls
 
-| Action | Keyboard | Touch |
-| --- | --- | --- |
-| Move | A / D or left / right arrows | Hold a direction |
-| Jump | W or Space | Swipe up |
-| Dash | Left Shift | Swipe left or right |
-| Attack | J | Attack button |
-| Sword wave | K | Skill button |
-| Air slam | S in midair | Swipe down in midair |
+*Mobile (Touch / Android APK):*
 
-Swipe on the right half of the screen, away from the buttons.
+- Left Side (`<` / `>`): Hold to Move Left / Right
+- Bottom-Right Buttons: Tap **ATK** (3-Hit Sword Combo) | Tap **SKILL** (Sword Wave Projectile)
+- Right Open Area (Swipe Gestures):
+  - Swipe Up: Jump
+  - Swipe Left / Right: Dash (brief invincibility i-frame; supports Dash-Cancel mid-attack)
+  - Swipe Down (in mid-air): Slam Attack (fast dive + AoE ground impact)
+
+*PC (WebGL Keyboard):*
+
+- `A` / `D`: Move Left / Right
+- `W` / `Space`: Jump
+- `Left Shift`: Dash (i-frame)
+- `J`: 3-Hit Attack Combo
+- `K`: Skill (Sword Wave)
+- `S` (in mid-air): Slam Attack
 
 ### Run locally
 
